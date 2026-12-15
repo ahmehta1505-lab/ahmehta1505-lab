@@ -1,16 +1,35 @@
-## Hi there 👋
+# Hi, I'm [Astha Mehta] 👋
 
-<!--
-**ahmehta1505-lab/ahmehta1505-lab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Engineering Student
 
-Here are some ideas to get you started:
+💻 Aspiring Software Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌱 Currently learning and improving my programming skills.
+
+### 💻 Technologies & Tools
+- Java
+- C++
+- PHP
+- HTML & CSS
+- JavaScript
+- MySQL
+- Git & GitHub
+
+### 🚀 What I'm Working On
+- Academic programming projects
+- Web development projects
+- Improving problem-solving skills
+
+### 🎯 Goals
+- Build real-world projects
+- Learn new technologies
+- Contribute to open-source projects
+- Grow as a software developer
+
+### 📫 Connect With Me
+- GitHub: [https://github.com/ahmehta1505-lab]
+- LinkedIn: [linkedin.com/in/astha-mehta-046604312]
+
+---
+
+⭐ Thanks for visiting my profile!
