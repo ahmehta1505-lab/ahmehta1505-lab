@@ -1,4 +1,4 @@
-# Hi, I'm [Astha Mehta] 👋
+# Hi, I'm Astha Mehta 👋
 
 🎓 Computer Engineering Student
 
@@ -6,7 +6,7 @@
 
 🌱 Currently learning and improving my programming skills.
 
-### 💻 Technologies & Tools
+ 💻 Technologies & Tools
 - Java
 - C++
 - PHP
@@ -15,20 +15,20 @@
 - MySQL
 - Git & GitHub
 
-### 🚀 What I'm Working On
+🚀 What I'm Working On
 - Academic programming projects
 - Web development projects
 - Improving problem-solving skills
 
-### 🎯 Goals
+ 🎯 Goals
 - Build real-world projects
 - Learn new technologies
 - Contribute to open-source projects
 - Grow as a software developer
 
-### 📫 Connect With Me
-- GitHub: [https://github.com/ahmehta1505-lab]
-- LinkedIn: [linkedin.com/in/astha-mehta-046604312]
+ 📫 Connect With Me
+- GitHub: https://github.com/ahmehta1505-lab
+- LinkedIn: linkedin.com/in/astha-mehta-046604312
 
 ---
 
